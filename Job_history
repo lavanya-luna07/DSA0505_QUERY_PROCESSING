@@ -1,0 +1,7 @@
+import pandas as pd
+
+df = pd.read_csv("job_history.csv")
+
+count = df.groupby("EMPLOYEE_ID").size()
+
+print(count[count >= 2].index)
